@@ -1,0 +1,102 @@
+{
+  "overall_status": "degraded",
+  "total_targets": 5,
+  "enabled_targets": 4,
+  "ok_targets": 2,
+  "degraded_targets": 1,
+  "down_targets": 1,
+  "paused_targets": 1,
+  "active_incidents": 1,
+  "overall_uptime_24h": 98.95,
+  "avg_response_time_24h_ms": 129.22,
+  "total_checks_24h": 475,
+  "failed_requests_24h": 5,
+  "targets": [
+    {
+      "id": 1,
+      "name": "Core Auth API",
+      "url": "https://auth.example.com/health",
+      "enabled": true,
+      "current_state": "ok",
+      "tags": [
+        "prod",
+        "auth",
+        "tier-1"
+      ],
+      "uptime_24h": 100.0,
+      "avg_response_time_24h_ms": 140.68,
+      "last_checked_at": "2026-12-16T13:32:45",
+      "last_status_code": 200,
+      "ssl_days_remaining": 78,
+      "open_incident_id": null
+    },
+    {
+      "id": 2,
+      "name": "Payments Gateway",
+      "url": "https://payments.example.com/v1/ping",
+      "enabled": true,
+      "current_state": "down",
+      "tags": [
+        "prod",
+        "payments",
+        "tier-1"
+      ],
+      "uptime_24h": 95.79,
+      "avg_response_time_24h_ms": 122.3,
+      "last_checked_at": "2026-12-16T13:32:40",
+      "last_status_code": 503,
+      "ssl_days_remaining": 78,
+      "open_incident_id": 3
+    },
+    {
+      "id": 3,
+      "name": "Public Marketing Site",
+      "url": "https://www.example.com/",
+      "enabled": true,
+      "current_state": "ok",
+      "tags": [
+        "web",
+        "public"
+      ],
+      "uptime_24h": 100.0,
+      "avg_response_time_24h_ms": 108.97,
+      "last_checked_at": "2026-12-16T13:32:20",
+      "last_status_code": 200,
+      "ssl_days_remaining": 78,
+      "open_incident_id": null
+    },
+    {
+      "id": 4,
+      "name": "Search Indexer API",
+      "url": "https://search.example.com/ready",
+      "enabled": true,
+      "current_state": "degraded",
+      "tags": [
+        "prod",
+        "search"
+      ],
+      "uptime_24h": 98.95,
+      "avg_response_time_24h_ms": 117.21,
+      "last_checked_at": "2026-12-16T13:32:50",
+      "last_status_code": 503,
+      "ssl_days_remaining": 78,
+      "open_incident_id": null
+    },
+    {
+      "id": 5,
+      "name": "Staging Webhook Relay",
+      "url": "https://staging-hooks.example.com/healthz",
+      "enabled": false,
+      "current_state": "ok",
+      "tags": [
+        "staging"
+      ],
+      "uptime_24h": 100.0,
+      "avg_response_time_24h_ms": 156.96,
+      "last_checked_at": "2026-12-16T07:33:00",
+      "last_status_code": 200,
+      "ssl_days_remaining": 78,
+      "open_incident_id": null
+    }
+  ]
+}

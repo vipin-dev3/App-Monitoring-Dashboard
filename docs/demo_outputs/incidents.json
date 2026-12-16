@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "id": 3,
+      "target_id": 2,
+      "target_name": "Payments Gateway",
+      "started_at": "2026-12-16T12:33:00",
+      "resolved_at": null,
+      "status": "open",
+      "cause": "Expected HTTP 200, got 503",
+      "failure_count": 4,
+      "duration_seconds": 3602.59,
+      "last_alert_sent_at": "2026-12-16T12:33:00"
+    },
+    {
+      "id": 2,
+      "target_id": 2,
+      "target_name": "Payments Gateway",
+      "started_at": "2026-12-14T12:33:00",
+      "resolved_at": "2026-12-14T12:48:00",
+      "status": "resolved",
+      "cause": "Expected HTTP 200, got 503",
+      "failure_count": 8,
+      "duration_seconds": 900.0,
+      "last_alert_sent_at": "2026-12-14T12:33:00"
+    },
+    {
+      "id": 1,
+      "target_id": 1,
+      "target_name": "Core Auth API",
+      "started_at": "2026-12-13T09:33:00",
+      "resolved_at": "2026-12-13T09:51:00",
+      "status": "resolved",
+      "cause": "Request timed out after 5.0s",
+      "failure_count": 6,
+      "duration_seconds": 1080.0,
+      "last_alert_sent_at": "2026-12-13T09:33:00"
+    }
+  ],
+  "total": 3,
+  "limit": 50,
+  "offset": 0
+}
